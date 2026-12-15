@@ -10,7 +10,7 @@ import androidx.compose.ui.graphics.Color
  * Brand seed color. The whole Material 3 ColorScheme is generated from this
  * color at runtime — see [AppTheme].
  */
-val seed = Color(0xFF8ECAE6)
+val seed = Color(0xFF8B5CF6) // AIMODS Tmusic: BitChord-style violet seed
 
 // ===== Semantic colors (not derivable from the color scheme) =====
 
@@ -18,7 +18,7 @@ val seed = Color(0xFF8ECAE6)
 val favoriteColor = Color(0xFFFF4081)
 
 /** Currently playing lyric line. */
-val lyricActiveColor = Color(0xFFFFFF00)
+val lyricActiveColor = Color(0xFF22D3EE) // AIMODS Tmusic: BitChord-style cyan
 
 val shimmerBackground = Color(0x7E383737)
 val shimmerLine = Color(0xFF4D4848)
